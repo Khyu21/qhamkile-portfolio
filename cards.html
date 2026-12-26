@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore My Portfolio | Qhamkile Mkhize</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">QM<span>.</span></a>
+
+        <p class="nav-label">GET TO KNOW ME</p>
+
+        <a href="mailto:mkhizeqhamkile726@gmail.com" class="contact-link">
+            Let's talk ↗
+        </a>
+    </header>
+
+    <main>
+        <section class="deck-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">A FEW THINGS ABOUT ME</p>
+                    <h2>Pick a card, <span>any card.</span></h2>
+                </div>
+
+                <p class="deck-count" id="deck-count">01 / 06</p>
+            </div>
+
+            <div class="deck-area">
+
+                <div class="card-stack" id="card-stack">
+                    <!-- JavaScript creates the cards here -->
+                </div>
+
+                <div class="deck-controls">
+                    <button id="skip-btn" class="skip-btn">
+                        ← Skip
+                    </button>
+
+                    <button id="view-btn" class="view-btn">
+                        Read this card →
+                    </button>
+                </div>
+
+                <p class="deck-hint">
+                    Swipe left to skip · Swipe right to read
+                </p>
+
+                <a href="index.html" class="back-home-link">
+                    ← Back to introduction
+                </a>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>MADE WITH CURIOSITY & A LITTLE PINK ♡</p>
+        <p>© 2026 Qhamkile Mkhize</p>
+    </footer>
+
+    <div class="modal" id="card-modal" aria-hidden="true">
+        <div class="modal-content">
+
+            <button class="close-modal" id="close-modal"
+                    aria-label="Close reading view">&times;</button>
+
+            <p class="eyebrow" id="modal-category"></p>
+
+            <h2 id="modal-title"></h2>
+
+            <div id="modal-body" aria-live="polite"></div>
+
+            <div class="reading-footer">
+                <span id="reading-count">01 / 06</span>
+
+                <button class="modal-next" id="modal-next">
+                    Continue →
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
